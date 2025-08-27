@@ -1,0 +1,30 @@
+{
+  "name": "regulation-dog-tracker",
+  "version": "1.0.0",
+  "description": "Advanced Discord bot for tracking hot dog consumption with teams, challenges, achievements, and detailed logging",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "setup": "node scripts/setup.js",
+    "deploy": "node src/deploy-commands.js",
+    "backup": "node scripts/backup.js",
+    "first-run": "npm run setup && npm run deploy && npm start"
+  },
+  "keywords": ["discord", "bot", "hotdog", "gamification", "tracking", "teams", "challenges"],
+  "author": "Dusky",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dusky/RegulationDogTracker.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Dusky/RegulationDogTracker/issues"
+  },
+  "homepage": "https://github.com/Dusky/RegulationDogTracker#readme",
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "sqlite3": "^5.1.6",
+    "dotenv": "^16.3.1"
+  }
+}
